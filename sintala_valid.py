@@ -585,7 +585,7 @@ def main():
     driver.get(URL_LOGIN)
 
     print("🔐 LOGIN MANUAL → MASUK MENU DATA INSTRUKTUR")
-    input("Tekan ENTER untuk mulai batch...")
+    input("Tekan ENTE untuk mulai batch...")
 
     for file_excel in sorted(os.listdir(FOLDER_EXCEL)):
         if not file_excel.endswith(".xlsx"):
