@@ -1,0 +1,95 @@
+09:54:54 [INFO] ============================================================
+09:54:54 [INFO] SINTALA VALIDATOR dimulai
+09:54:54 [INFO] ============================================================
+09:55:08 [INFO] FILE: 18. UPTD BLK Purbalingga.xlsx
+09:55:08 [INFO] Total instruktur: 10
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Edi Rahmat
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Fajar Wahdan Saleh
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Kusworo
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Nanang Gatot Sujarwo
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Anto
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Supriyanto
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Kanti Lekstiyarini
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → NARSITO
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Kristin Muktiana
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Ginanjar Luwih Prayogi
+09:55:08 [INFO] Hasil disimpan → Output UPTD Semarang/18. UPTD BLK Purbalingga/HASIL VALIDASI.xlsx
+09:55:08 [DEBUG] Autosave setelah 10 instruktur
+09:55:08 [INFO] Hasil disimpan → Output UPTD Semarang/18. UPTD BLK Purbalingga/HASIL VALIDASI.xlsx
+09:55:08 [INFO] FILE: 19. UPTD BLK Kab Pemalang.xlsx
+09:55:08 [INFO] Total instruktur: 13
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Ratih Wijayaningsih
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Endang Wijayanti
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Febriadi Triyono
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Pindho Bagus Purnomo
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Samsudin
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Syahbandi Uli Akbar
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Febby Haryo Agung Nugroho
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → ALFIAN BANI SUSILOPUTRA
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Yusfika Adiyati
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → HESMA GHINA FARIBAH
+09:55:08 [INFO] Hasil disimpan → Output UPTD Semarang/19. UPTD BLK Kab Pemalang/HASIL VALIDASI.xlsx
+09:55:08 [DEBUG] Autosave setelah 10 instruktur
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Herdiana Ekasari
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Abdurokhman
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Wandi Dwi Setiawan
+09:55:08 [INFO] Hasil disimpan → Output UPTD Semarang/19. UPTD BLK Kab Pemalang/HASIL VALIDASI.xlsx
+09:55:08 [INFO] FILE: 20. UPTD BLK Kab. Jepara.xlsx
+09:55:08 [INFO] Total instruktur: 14
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Joko Dwi Cahyono
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Jimmy Ahmad
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Deni Al Arif
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Nur Zaenudin
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Lailatul Fitriana
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Sholihul Huda
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Purnomo
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Doni Setiawan Pramono
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Mega Asmara Shita Dewi
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Nurul Asmawati
+09:55:08 [INFO] Hasil disimpan → Output UPTD Semarang/20. UPTD BLK Kab. Jepara/HASIL VALIDASI.xlsx
+09:55:08 [DEBUG] Autosave setelah 10 instruktur
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Aditia Adventa
+09:55:08 [DEBUG] [RESUME] Sudah ada folder → Nining Masturah
+09:55:08 [INFO] [SKIP] NIK tidak valid →  / raw=''
+09:55:08 [INFO] [SKIP] NIK tidak valid →  / raw=''
+09:55:08 [INFO] Hasil disimpan → Output UPTD Semarang/20. UPTD BLK Kab. Jepara/HASIL VALIDASI.xlsx
+09:55:08 [INFO] FILE: 21. UPTD BLK Kota Semarang.xlsx
+09:55:10 [INFO] Total instruktur: 22
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → Sidik Indra Permana
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → Jumanto
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → Daud Muhammad Riyanto
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → Bangun Tulus Sri Budoyo
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → Nurul Rizkiyati Fatonah
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → Fariza Halidatsani Azhra
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → Devi Amalia Ayuningtias
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → Sembadra Dyah Fitriani
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → Maya Masita
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → Magister Alfatah Kalijaga
+09:55:10 [INFO] Hasil disimpan → Output UPTD Semarang/21. UPTD BLK Kota Semarang/HASIL VALIDASI.xlsx
+09:55:10 [DEBUG] Autosave setelah 10 instruktur
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → Yoga Satria
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → Maria Kadita
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → Dian Novia Permata Sari
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → Farokah
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → Indah Supriyantini
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → Tatak Wahyudi Krisno Wibowo
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → RIYADL MUTTAQIN
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → HARYONO
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → SUMIANTO
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → Muh kharis
+09:55:10 [INFO] Hasil disimpan → Output UPTD Semarang/21. UPTD BLK Kota Semarang/HASIL VALIDASI.xlsx
+09:55:10 [DEBUG] Autosave setelah 20 instruktur
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → iwan adi rusdiyanto
+09:55:10 [DEBUG] [RESUME] Sudah ada folder → TUKIDI
+09:55:10 [INFO] Hasil disimpan → Output UPTD Semarang/21. UPTD BLK Kota Semarang/HASIL VALIDASI.xlsx
+09:55:10 [INFO] FILE: 24. UPT BLK Kota Magelang.xlsx
+09:55:10 [INFO] Total instruktur: 7
+09:55:24 [INFO] [OK] Agustina Panca Nugraheni | NIK=3371015408710007 | dokumen=0
+09:55:26 [INFO] [OK] Mafridho Bagus Yusuf | NIK=3322111904950001 | dokumen=1
+09:55:28 [INFO] [OK] Reagenda Mahardeka | NIK=3371011608870001 | dokumen=1
+09:55:31 [INFO] [OK] Afif Fadhlullah | NIK=3308092109950001 | dokumen=0
+09:55:44 [INFO] [OK] Gunanto Rudi Hartono | NIK=3371020708800001 | dokumen=0
+09:55:56 [INFO] [OK] Hanif Nur Prasetyo | NIK=3371011607900002 | dokumen=0
+09:56:09 [INFO] [OK] DIAN OCTAVIANNA | NIK=3371016210760001 | dokumen=1
+09:56:09 [INFO] Hasil disimpan → Output UPTD Semarang/24. UPT BLK Kota Magelang/HASIL VALIDASI.xlsx
+09:56:09 [INFO] SELESAI
