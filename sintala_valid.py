@@ -4,7 +4,6 @@ import os
 import requests
 import re
 import logging
-
 from datetime import datetime
 from selenium import webdriver
 from selenium.webdriver.common.by import By
@@ -114,6 +113,11 @@ def setup_logger(folder_output: str) -> logging.Logger:
     logger.propagate = False
 
     fmt = logging.Formatter("%(asctime)s [%(levelname)s] %(message)s", "%H:%M:%S")
+
+    # Tutup & hapus handler lama agar tidak duplikat saat dipanggil ulang per file
+    for h in logger.handlers[:]:
+        h.close()
+        logger.removeHandler(h)
 
     # File handler — semua level
     fh = logging.FileHandler(log_path, encoding="utf-8")
@@ -287,16 +291,12 @@ def fast_check_tab(driver) -> bool:
 
 def init_driver() -> webdriver.Chrome:
     options = webdriver.ChromeOptions()
-    options.binary_location = "/usr/bin/chromium-browser"
     options.add_argument("--start-maximized")
-    options.add_argument("--disable-dev-shm-usage")
-    options.add_argument("--no-sandbox")
 
     profile_path = os.path.join(os.getcwd(), "chrome_profile")
     options.add_argument(f"--user-data-dir={profile_path}")
 
-    service = Service("/usr/bin/chromedriver")
-    return webdriver.Chrome(service=service, options=options)
+    return webdriver.Chrome(service=Service(), options=options)
 
 
 KATEGORI_REKAP = [
@@ -585,7 +585,7 @@ def main():
     driver.get(URL_LOGIN)
 
     print("🔐 LOGIN MANUAL → MASUK MENU DATA INSTRUKTUR")
-    input("Tekan ENTE untuk mulai batch...")
+    input("Tekan ENTER untuk mulai...")
 
     for file_excel in sorted(os.listdir(FOLDER_EXCEL)):
         if not file_excel.endswith(".xlsx"):
@@ -593,13 +593,16 @@ def main():
 
         nama_bpvp = os.path.splitext(file_excel)[0]
         print(f"\n📂 Memproses: {nama_bpvp}")
-        log.info(f"FILE: {file_excel}")
 
         folder_bpvp          = os.path.join(FOLDER_OUTPUT, nama_bpvp)
         folder_download_root = os.path.join(folder_bpvp, "HASIL DOWNLOAD INSTRUKTUR")
         hasil_validasi_path  = os.path.join(folder_bpvp, "HASIL VALIDASI.xlsx")
 
         os.makedirs(folder_download_root, exist_ok=True)
+
+        # Log masuk ke folder file masing-masing
+        log = setup_logger(folder_bpvp)
+        log.info(f"FILE: {file_excel}")
 
         # Baca Excel — gunakan converter agar NIK tidak diubah pandas
         df = pd.read_excel(
