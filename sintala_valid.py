@@ -24,11 +24,10 @@ from tqdm import tqdm
 # =================================================
 # ⚙️ KONFIGURASI
 # =================================================
-FOLDER_EXCEL   = "UPTD Semarang"
-FOLDER_OUTPUT  = "Output UPTD Semarang"
+FOLDER_EXCEL   = "Input UPTD"
+FOLDER_OUTPUT  = "Output UPTD"
 
-ENABLE_DOWNLOAD       = False   # True = download, False = validasi saja
-STRICT_NIK_VALIDATION = False    # True = hanya izinkan NIK tepat 16 digit
+ENABLE_DOWNLOAD = False   # True = download, False = validasi saja
 
 TARGET_DOWNLOAD = [
     "Metodologi",
@@ -149,18 +148,16 @@ def bersihkan_nama(teks) -> str:
 
 def normalisasi_nik(raw) -> str | None:
     """
-    Konversi berbagai format NIK dari Excel menjadi string 16 digit murni.
-    Menangani:
-      - float Excel  → "3201234567890001.0"  →  "3201234567890001"
-      - string biasa → "3201234567890001"    →  "3201234567890001"
-      - angka desimal → 3.201234567890001e+15  → via int() dulu
+    Konversi NIK dari Excel ke string digit murni.
+    Menangani float Excel, notasi ilmiah, dan karakter non-digit.
+    Hanya skip kalau benar-benar kosong atau tidak ada digit sama sekali.
     """
     if pd.isna(raw):
         return None
 
     raw_str = str(raw).strip()
 
-    # Jika notasi ilmiah / float, konversi ke int dulu
+    # Tangani notasi ilmiah / float Excel (misal 3.2e+15)
     try:
         raw_str = str(int(float(raw_str)))
     except (ValueError, OverflowError):
@@ -168,9 +165,8 @@ def normalisasi_nik(raw) -> str | None:
 
     nik = re.sub(r"\D", "", raw_str)
 
-    if STRICT_NIK_VALIDATION and len(nik) != 16:
-        return None
-    if not STRICT_NIK_VALIDATION and not (15 <= len(nik) <= 16):
+    # Skip hanya kalau tidak ada digit sama sekali
+    if len(nik) == 0:
         return None
 
     return nik
@@ -292,11 +288,22 @@ def fast_check_tab(driver) -> bool:
 def init_driver() -> webdriver.Chrome:
     options = webdriver.ChromeOptions()
     options.add_argument("--start-maximized")
+    options.add_argument("--disable-dev-shm-usage")
+    options.add_argument("--no-sandbox")
 
     profile_path = os.path.join(os.getcwd(), "chrome_profile")
     options.add_argument(f"--user-data-dir={profile_path}")
 
-    return webdriver.Chrome(service=Service(), options=options)
+    if os.name == "posix":
+        # Linux: pakai path chromium eksplisit
+        chromium_path = "/usr/bin/chromium-browser"
+        if os.path.exists(chromium_path):
+            options.binary_location = chromium_path
+        return webdriver.Chrome(service=Service("/usr/bin/chromedriver"), options=options)
+    else:
+        # Windows: webdriver-manager auto-download chromedriver yang sesuai
+        from webdriver_manager.chrome import ChromeDriverManager
+        return webdriver.Chrome(service=Service(ChromeDriverManager().install()), options=options)
 
 
 KATEGORI_REKAP = [

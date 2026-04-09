@@ -1,0 +1,7 @@
+09:49:19 [INFO] FILE: 10. UPTD BLK Sawahlunto.xlsx
+09:49:19 [INFO] Total instruktur: 4
+09:49:22 [INFO] [OK] Ria Saputra | NIK=1373042107840002 | dokumen=5
+09:49:26 [INFO] [OK] Ilwanto | NIK=1373010201740001 | dokumen=5
+09:49:30 [INFO] [OK] AULIA NUR INDRA | NIK=1373022408770001 | dokumen=0
+09:49:43 [INFO] [OK] Tomi Afriyanto | NIK=1373012404800002 | dokumen=0
+09:49:43 [INFO] Hasil disimpan → Output UPTD\10. UPTD BLK Sawahlunto\HASIL VALIDASI.xlsx

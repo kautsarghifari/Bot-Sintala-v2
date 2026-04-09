@@ -1,0 +1,12 @@
+09:38:58 [INFO] FILE: 1. UPTD BLK Batusangkar.xlsx
+09:38:59 [INFO] Total instruktur: 9
+09:38:59 [DEBUG] [RESUME] Sudah ada folder → Erman Nofrianto
+09:38:59 [DEBUG] [RESUME] Sudah ada folder → SURMIKO
+09:38:59 [DEBUG] [RESUME] Sudah ada folder → Citra Permata Sari
+09:38:59 [DEBUG] [RESUME] Sudah ada folder → Armentoni
+09:38:59 [DEBUG] [RESUME] Sudah ada folder → Muhammad Ihsan
+09:38:59 [DEBUG] [RESUME] Sudah ada folder → Fikri Fiqi Aulia
+09:38:59 [DEBUG] [RESUME] Sudah ada folder → Rido Yunanda
+09:38:59 [DEBUG] [RESUME] Sudah ada folder → Aprilia
+09:38:59 [DEBUG] [RESUME] Sudah ada folder → Helmizati
+09:38:59 [INFO] Hasil disimpan → Output UPTD\1. UPTD BLK Batusangkar\HASIL VALIDASI.xlsx

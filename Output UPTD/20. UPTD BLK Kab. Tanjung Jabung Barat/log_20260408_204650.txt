@@ -1,0 +1,90 @@
+20:46:50 [INFO] FILE: 20. UPTD BLK Kab. Tanjung Jabung Barat.xlsx
+20:46:50 [INFO] Total instruktur: 7
+20:46:52 [WARNING] WebDriver error (retry 1/2) → Vina Mayangsari: Message: stale element reference: stale element not found
+  (Session info: chrome=146.0.7680.178); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6dd5529c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6dd27a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6dcfddb2d]
+	chromedriver!(No symbol) [0x7ff6dcff523e]
+	chromedriver!(No symbol) [0x7ff6dcff3940]
+	chromedriver!(No symbol) [0x7ff6dcfe677d]
+	chromedriver!(No symbol) [0x7ff6dcfe68f7]
+	chromedriver!(No symbol) [0x7ff6dcfe450e]
+	chromedriver!(No symbol) [0x7ff6dcfe8f5f]
+	chromedriver!(No symbol) [0x7ff6dd084f41]
+	chromedriver!(No symbol) [0x7ff6dd05ff8a]
+	chromedriver!(No symbol) [0x7ff6dd083b9b]
+	chromedriver!(No symbol) [0x7ff6dd029298]
+	chromedriver!(No symbol) [0x7ff6dd02a183]
+	chromedriver!GetHandleVerifier [0x7ff6dd57de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6dd578588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6dd599d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6dd296785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6dd29facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6dd283634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6dd2837e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6dd267e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffdf5cde8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffdf732c48c+2c]
+
+20:47:10 [INFO] [OK] Vina Mayangsari | NIK=1571014408950001 | dokumen=3
+20:47:24 [INFO] [OK] MUHAMMAD FHADLAN MA`ALIF, S.Pd | NIK=1506023004990001 | dokumen=2
+20:47:37 [INFO] [OK] Tri Wahyu Adi Putra | NIK=1506041708970001 | dokumen=0
+20:47:39 [WARNING] WebDriver error (retry 1/2) → Siti Hajar: Message: stale element reference: stale element not found
+  (Session info: chrome=146.0.7680.178); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6dd5529c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6dd27a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6dcfddb2d]
+	chromedriver!(No symbol) [0x7ff6dcff523e]
+	chromedriver!(No symbol) [0x7ff6dcff3940]
+	chromedriver!(No symbol) [0x7ff6dcfe677d]
+	chromedriver!(No symbol) [0x7ff6dcfe68f7]
+	chromedriver!(No symbol) [0x7ff6dcfe450e]
+	chromedriver!(No symbol) [0x7ff6dcfe8f5f]
+	chromedriver!(No symbol) [0x7ff6dd084f41]
+	chromedriver!(No symbol) [0x7ff6dd05ff8a]
+	chromedriver!(No symbol) [0x7ff6dd083b9b]
+	chromedriver!(No symbol) [0x7ff6dd029298]
+	chromedriver!(No symbol) [0x7ff6dd02a183]
+	chromedriver!GetHandleVerifier [0x7ff6dd57de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6dd578588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6dd599d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6dd296785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6dd29facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6dd283634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6dd2837e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6dd267e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffdf5cde8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffdf732c48c+2c]
+
+20:47:44 [WARNING] WebDriver error (retry 2/2) → Siti Hajar: Message: stale element reference: stale element not found
+  (Session info: chrome=146.0.7680.178); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6dd5529c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6dd27a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6dcfddb2d]
+	chromedriver!(No symbol) [0x7ff6dcff523e]
+	chromedriver!(No symbol) [0x7ff6dcff3940]
+	chromedriver!(No symbol) [0x7ff6dcfe677d]
+	chromedriver!(No symbol) [0x7ff6dcfe68f7]
+	chromedriver!(No symbol) [0x7ff6dcfe450e]
+	chromedriver!(No symbol) [0x7ff6dcfe8f5f]
+	chromedriver!(No symbol) [0x7ff6dd084f41]
+	chromedriver!(No symbol) [0x7ff6dd05ff8a]
+	chromedriver!(No symbol) [0x7ff6dd083b9b]
+	chromedriver!(No symbol) [0x7ff6dd029298]
+	chromedriver!(No symbol) [0x7ff6dd02a183]
+	chromedriver!GetHandleVerifier [0x7ff6dd57de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6dd578588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6dd599d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6dd296785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6dd29facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6dd283634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6dd2837e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6dd267e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffdf5cde8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffdf732c48c+2c]
+
+20:47:59 [INFO] [TIDAK DITEMUKAN] NIK=150604480808990016 → Siti Hajar

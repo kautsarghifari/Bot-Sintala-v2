@@ -1,0 +1,12 @@
+10:02:12 [INFO] FILE: 18. BLK Kab. Kerinci.xlsx
+10:02:12 [INFO] Total instruktur: 9
+10:02:12 [DEBUG] [RESUME] Sudah ada folder → Kafrizal
+10:02:12 [DEBUG] [RESUME] Sudah ada folder → Oka Saputra
+10:02:12 [DEBUG] [RESUME] Sudah ada folder → Firman M,
+10:02:12 [DEBUG] [RESUME] Sudah ada folder → Lylian Witri
+10:02:12 [DEBUG] [RESUME] Sudah ada folder → Yuliani
+10:02:12 [DEBUG] [RESUME] Sudah ada folder → Jatirinus
+10:02:12 [DEBUG] [RESUME] Sudah ada folder → Nike Rama Putri
+10:02:12 [DEBUG] [RESUME] Sudah ada folder → TIYA LESTARI
+10:02:12 [DEBUG] [RESUME] Sudah ada folder → Dewi Afrina
+10:02:12 [INFO] Hasil disimpan → Output UPTD\18. BLK Kab. Kerinci\HASIL VALIDASI.xlsx

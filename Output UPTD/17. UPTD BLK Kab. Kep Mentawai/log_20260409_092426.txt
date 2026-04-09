@@ -1,0 +1,7 @@
+09:24:26 [INFO] FILE: 17. UPTD BLK Kab. Kep Mentawai.xlsx
+09:24:26 [INFO] Total instruktur: 4
+09:24:30 [INFO] [OK] TEGAR YUS HERIYANTO | NIK=1271182001030001 | dokumen=0
+09:24:33 [INFO] [OK] Raymond Ricardo siburian | NIK=1213022705940001 | dokumen=0
+09:24:36 [INFO] [OK] Andi Tryandi | NIK=1306112205980003 | dokumen=0
+09:24:50 [INFO] [OK] Fransiskus Saroro | NIK=1309071111760001 | dokumen=0
+09:24:50 [INFO] Hasil disimpan → Output UPTD\17. UPTD BLK Kab. Kep Mentawai\HASIL VALIDASI.xlsx

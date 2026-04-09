@@ -1,0 +1,13 @@
+09:11:55 [INFO] FILE: 1. UPTD BLK Batusangkar.xlsx
+09:11:55 [INFO] Total instruktur: 9
+09:11:59 [INFO] [OK] Erman Nofrianto | NIK=1301051611830001 | dokumen=2
+09:12:02 [INFO] [OK] SURMIKO | NIK=1302112912830002 | dokumen=14
+09:12:06 [INFO] [OK] Citra Permata Sari | NIK=1304054612890003 | dokumen=1
+09:12:09 [INFO] [OK] Armentoni | NIK=1304033107780001 | dokumen=0
+09:12:12 [INFO] [OK] Muhammad Ihsan | NIK=1371070105870004 | dokumen=3
+09:12:16 [INFO] [OK] Fikri Fiqi Aulia | NIK=1304051912950001 | dokumen=2
+09:12:19 [INFO] [OK] Rido Yunanda | NIK=1376011302870002 | dokumen=3
+09:12:24 [INFO] [OK] Aprilia | NIK=1304084604690002 | dokumen=0
+09:12:27 [INFO] [OK] Helmizati | NIK=1304085504850004 | dokumen=0
+09:12:27 [INFO] Hasil disimpan → Output UPTD\1. UPTD BLK Batusangkar\HASIL VALIDASI.xlsx
+09:12:27 [INFO] SELESAI

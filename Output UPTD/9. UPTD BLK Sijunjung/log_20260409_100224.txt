@@ -1,0 +1,24 @@
+10:02:24 [INFO] FILE: 9. UPTD BLK Sijunjung.xlsx
+10:02:24 [INFO] Total instruktur: 18
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → Andri Alindra
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → Cici Jhonita
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → Octhavina Hasma
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → Refendi
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → ADRIA NOVEL
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → Vebriny Hariyanto
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → MUTIARA LAFIYONA
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → Fajar kristiar angga
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → SALSA DILA
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → SINTYA DWITAMI
+10:02:24 [INFO] Hasil disimpan → Output UPTD\9. UPTD BLK Sijunjung\HASIL VALIDASI.xlsx
+10:02:24 [DEBUG] Autosave setelah 10 instruktur
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → Yola Oksandra
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → MEUTIA EKA PUTRI
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → Andhika Dwi Sakti
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → Hari Firmansyah
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → Dinda aprilia alwi
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → Kartika Shara Ningsih
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → Dian Anggraini
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → Rahma Dhiana
+10:02:24 [INFO] Hasil disimpan → Output UPTD\9. UPTD BLK Sijunjung\HASIL VALIDASI.xlsx
+10:02:24 [INFO] SELESAI

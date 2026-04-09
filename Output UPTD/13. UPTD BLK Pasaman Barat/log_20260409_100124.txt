@@ -1,0 +1,11 @@
+10:01:24 [INFO] FILE: 13. UPTD BLK Pasaman Barat.xlsx
+10:01:24 [INFO] Total instruktur: 8
+10:01:28 [INFO] [OK] Muhammad Nurul | NIK=1505090201970001 | dokumen=2
+10:01:31 [INFO] [OK] Erlin Febriani | NIK=1303076402940001 | dokumen=1
+10:01:35 [INFO] [OK] Aulia Rahman | NIK=1308122304970001 | dokumen=0
+10:01:39 [INFO] [OK] Ali Usman | NIK=1213072208950001 | dokumen=0
+10:01:42 [INFO] [OK] Fandi Septian | NIK=1374022309900001 | dokumen=4
+10:01:45 [INFO] [OK] Aditya Fahlefi | NIK=1308122011960001 | dokumen=1
+10:01:59 [INFO] [OK] FITRI HANDAYANI | NIK=1312035709930003 | dokumen=0
+10:02:12 [INFO] [OK] RENI MASRI | NIK=1312035806840003 | dokumen=1
+10:02:12 [INFO] Hasil disimpan → Output UPTD\13. UPTD BLK Pasaman Barat\HASIL VALIDASI.xlsx

@@ -1,0 +1,10 @@
+10:02:12 [INFO] FILE: 20. UPTD BLK Kab. Tanjung Jabung Barat.xlsx
+10:02:12 [INFO] Total instruktur: 7
+10:02:12 [DEBUG] [RESUME] Sudah ada folder → Vina Mayangsari
+10:02:12 [DEBUG] [RESUME] Sudah ada folder → MUHAMMAD FHADLAN MA`ALIF, S.Pd
+10:02:12 [DEBUG] [RESUME] Sudah ada folder → Tri Wahyu Adi Putra
+10:02:24 [INFO] [TIDAK DITEMUKAN] NIK=150604480808990016 → Siti Hajar
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → rusli
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → Hajral
+10:02:24 [DEBUG] [RESUME] Sudah ada folder → Ahmad Devi
+10:02:24 [INFO] Hasil disimpan → Output UPTD\20. UPTD BLK Kab. Tanjung Jabung Barat\HASIL VALIDASI.xlsx

@@ -1,0 +1,7 @@
+10:01:24 [INFO] FILE: 10. UPTD BLK Sawahlunto.xlsx
+10:01:24 [INFO] Total instruktur: 4
+10:01:24 [DEBUG] [RESUME] Sudah ada folder → Ria Saputra
+10:01:24 [DEBUG] [RESUME] Sudah ada folder → Ilwanto
+10:01:24 [DEBUG] [RESUME] Sudah ada folder → AULIA NUR INDRA
+10:01:24 [DEBUG] [RESUME] Sudah ada folder → Tomi Afriyanto
+10:01:24 [INFO] Hasil disimpan → Output UPTD\10. UPTD BLK Sawahlunto\HASIL VALIDASI.xlsx

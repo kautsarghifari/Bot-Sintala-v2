@@ -1,0 +1,7 @@
+09:49:43 [INFO] FILE: 17. UPTD BLK Kab. Kep Mentawai.xlsx
+09:49:43 [INFO] Total instruktur: 4
+09:49:43 [DEBUG] [RESUME] Sudah ada folder → TEGAR YUS HERIYANTO
+09:49:43 [DEBUG] [RESUME] Sudah ada folder → Raymond Ricardo siburian
+09:49:43 [DEBUG] [RESUME] Sudah ada folder → Andi Tryandi
+09:49:43 [DEBUG] [RESUME] Sudah ada folder → Fransiskus Saroro
+09:49:43 [INFO] Hasil disimpan → Output UPTD\17. UPTD BLK Kab. Kep Mentawai\HASIL VALIDASI.xlsx

@@ -1,0 +1,24 @@
+09:39:11 [INFO] FILE: 9. UPTD BLK Sijunjung.xlsx
+09:39:11 [INFO] Total instruktur: 18
+09:39:15 [INFO] [OK] Andri Alindra | NIK=1303040609780001 | dokumen=14
+09:39:29 [INFO] [OK] Cici Jhonita | NIK=1303084505960001 | dokumen=1
+09:39:43 [INFO] [OK] Octhavina Hasma | NIK=1303045010940004 | dokumen=3
+09:39:46 [INFO] [OK] Refendi | NIK=1303040503760003 | dokumen=9
+09:40:01 [INFO] [OK] ADRIA NOVEL | NIK=1303092206880001 | dokumen=0
+09:40:15 [INFO] [OK] Vebriny Hariyanto | NIK=1303046502880002 | dokumen=0
+09:40:18 [INFO] [OK] MUTIARA LAFIYONA | NIK=1372016112010021 | dokumen=0
+09:40:32 [INFO] [OK] Fajar kristiar angga | NIK=1304012608940002 | dokumen=0
+09:40:35 [INFO] [OK] SALSA DILA | NIK=1405024206020005 | dokumen=0
+09:40:39 [INFO] [OK] SINTYA DWITAMI | NIK=1310044507970003 | dokumen=0
+09:40:39 [INFO] Hasil disimpan → Output UPTD\9. UPTD BLK Sijunjung\HASIL VALIDASI.xlsx
+09:40:39 [DEBUG] Autosave setelah 10 instruktur
+09:40:43 [INFO] [OK] Yola Oksandra | NIK=1505025210930003 | dokumen=0
+09:40:47 [INFO] [OK] MEUTIA EKA PUTRI | NIK=1303046810910001 | dokumen=0
+09:40:50 [INFO] [OK] Andhika Dwi Sakti | NIK=1304010410000008 | dokumen=0
+09:41:04 [INFO] [OK] Hari Firmansyah | NIK=1508032809900002 | dokumen=0
+09:41:18 [INFO] [OK] Dinda aprilia alwi | NIK=1303085804000001 | dokumen=0
+09:41:21 [INFO] [OK] Kartika Shara Ningsih | NIK=1303056807960002 | dokumen=0
+09:41:24 [INFO] [OK] Dian Anggraini | NIK=1303104801830002 | dokumen=0
+09:41:28 [INFO] [OK] Rahma Dhiana | NIK=1303045201990003 | dokumen=0
+09:41:28 [INFO] Hasil disimpan → Output UPTD\9. UPTD BLK Sijunjung\HASIL VALIDASI.xlsx
+09:41:28 [INFO] SELESAI
